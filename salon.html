@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Beauty & Spa | Студия красоты премиум-класса в Алматы</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Montserrat', sans-serif; }
+    .font-cormorant { font-family: 'Cormorant Garamond', serif; }
+  </style>
+</head>
+<body class="bg-neutral-900 text-neutral-100 antialiased selection:bg-rose-400 selection:text-neutral-950">
+
+  <!-- Навигация -->
+  <nav class="fixed w-full z-50 bg-neutral-900/80 backdrop-blur-md border-b border-neutral-800">
+    <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <span class="text-2xl font-cormorant font-bold tracking-widest text-rose-300">AURA BEAUTY</span>
+        <span class="text-xs px-2.5 py-0.5 rounded-full bg-rose-500/10 text-rose-300 border border-rose-500/30">Salon & Spa</span>
+      </div>
+      <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-neutral-300">
+        <a href="#services" class="hover:text-rose-300 transition">Услуги & Цены</a>
+        <a href="#masters" class="hover:text-rose-300 transition">Топ-мастера</a>
+        <a href="#reviews" class="hover:text-rose-300 transition">Отзывы</a>
+        <a href="#contacts" class="hover:text-rose-300 transition">Контакты</a>
+      </div>
+      <a href="https://wa.me/77000000000?text=Здравствуйте!%20Хочу%20записаться%20на%20услугу%20в%20AURA" class="bg-rose-400 hover:bg-rose-300 text-neutral-950 px-5 py-2.5 rounded-full font-semibold text-xs tracking-wider uppercase transition shadow-lg shadow-rose-400/20">
+        Онлайн-запись
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-rose-950/30 via-neutral-900 to-neutral-950"></div>
+    <div class="relative max-w-4xl mx-auto px-4 text-center z-10 py-16">
+      <span class="inline-block text-xs uppercase tracking-[0.3em] text-rose-300 mb-4 font-semibold">Пространство заботы о вашей естественной красоте</span>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-cormorant font-bold leading-tight mb-6">
+        Безупречный стиль и премиальный уход в Алматы
+      </h1>
+      <p class="text-neutral-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+        Сложные окрашивания, маникюр в 4 руки, японские SPA-ритуалы и эстетическая косметология от сертифицированных стилистов.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://wa.me/77000000000?text=Здравствуйте!%20Хочу%20получить%20скидку%2015%%20на%20первый%20визит" class="w-full sm:w-auto bg-rose-400 hover:bg-rose-300 text-neutral-950 px-8 py-4 rounded-full font-bold text-sm uppercase tracking-wider transition text-center shadow-xl shadow-rose-400/25">
+          Записаться со скидкой 15% 💬
+        </a>
+        <a href="#services" class="w-full sm:w-auto bg-neutral-800 hover:bg-neutral-700 text-neutral-200 border border-neutral-700 px-8 py-4 rounded-full font-medium text-sm transition text-center">
+          Прайс-лист услуг
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-neutral-800 text-left">
+        <div class="p-3">
+          <div class="text-2xl font-cormorant font-bold text-rose-300">4.95 ★</div>
+          <div class="text-xs text-neutral-400 mt-1">Более 650 отзывов в 2ГИС</div>
+        </div>
+        <div class="p-3">
+          <div class="text-2xl font-cormorant font-bold text-rose-300">4 руки</div>
+          <div class="text-xs text-neutral-400 mt-1">Маникюр + педикюр за 90 мин</div>
+        </div>
+        <div class="p-3">
+          <div class="text-2xl font-cormorant font-bold text-rose-300">Kaspi Red</div>
+          <div class="text-xs text-neutral-400 mt-1">Рассрочка 0-0-3 и бонусы</div>
+        </div>
+        <div class="p-3">
+          <div class="text-2xl font-cormorant font-bold text-rose-300">100% стерильно</div>
+          <div class="text-xs text-neutral-400 mt-1">Медицинский сухожар ГП-20</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги и Цены -->
+  <section id="services" class="py-24 bg-neutral-950 border-t border-neutral-800">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-rose-300 font-semibold mb-3">Прайс-лист</h2>
+        <p class="text-3xl md:text-4xl font-cormorant font-bold">Популярные направления студии</p>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Услуга 1 -->
+        <div class="bg-neutral-900/60 p-6 rounded-2xl border border-neutral-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-rose-400/40 transition">
+          <div>
+            <h3 class="font-cormorant text-xl font-bold text-neutral-100">Комплекс «Маникюр + Снятие + Выравнивание + Гель-лак»</h3>
+            <p class="text-sm text-neutral-400 mt-1">Премиальные базы Luxio, стерильные крафт-пакеты, массаж рук с маслом</p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <span class="text-lg font-cormorant font-bold text-rose-300">8 500 ₸</span>
+            <a href="https://wa.me/77000000000?text=Запись%20на%20маникюр" class="text-xs bg-rose-400/10 text-rose-300 border border-rose-400/30 px-4 py-2 rounded-full hover:bg-rose-400 hover:text-neutral-950 transition font-medium">Записаться</a>
+          </div>
+        </div>
+
+        <!-- Услуга 2 -->
+        <div class="bg-neutral-900/60 p-6 rounded-2xl border border-neutral-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-rose-400/40 transition">
+          <div>
+            <h3 class="font-cormorant text-xl font-bold text-neutral-100">Сложное окрашивание (Airtouch / Balayage / Шатуш)</h3>
+            <p class="text-sm text-neutral-400 mt-1">Красители Wella & Davines, глубокий уход Olaplex, укладка на брашинг в подарок</p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <span class="text-lg font-cormorant font-bold text-rose-300">от 28 000 ₸</span>
+            <a href="https://wa.me/77000000000?text=Запись%20на%20окрашивание" class="text-xs bg-rose-400/10 text-rose-300 border border-rose-400/30 px-4 py-2 rounded-full hover:bg-rose-400 hover:text-neutral-950 transition font-medium">Записаться</a>
+          </div>
+        </div>
+
+        <!-- Услуга 3 -->
+        <div class="bg-neutral-900/60 p-6 rounded-2xl border border-neutral-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-rose-400/40 transition">
+          <div>
+            <h3 class="font-cormorant text-xl font-bold text-neutral-100">Японское абсолютное счастье для волос Lebel</h3>
+            <p class="text-sm text-neutral-400 mt-1">Многоступенчатая реконструкция структуры волос на клеточном уровне</p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <span class="text-lg font-cormorant font-bold text-rose-300">18 000 ₸</span>
+            <a href="https://wa.me/77000000000?text=Запись%20на%20Lebel" class="text-xs bg-rose-400/10 text-rose-300 border border-rose-400/30 px-4 py-2 rounded-full hover:bg-rose-400 hover:text-neutral-950 transition font-medium">Записаться</a>
+          </div>
+        </div>
+
+        <!-- Услуга 4 -->
+        <div class="bg-neutral-900/60 p-6 rounded-2xl border border-neutral-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-rose-400/40 transition">
+          <div>
+            <h3 class="font-cormorant text-xl font-bold text-neutral-100">Ламинирование и архитектура бровей + окрашивание</h3>
+            <p class="text-sm text-neutral-400 mt-1">Идеальная форма под анатомию лица, стойкость до 6 недель</p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <span class="text-lg font-cormorant font-bold text-rose-300">7 000 ₸</span>
+            <a href="https://wa.me/77000000000?text=Запись%20на%20брови" class="text-xs bg-rose-400/10 text-rose-300 border border-rose-400/30 px-4 py-2 rounded-full hover:bg-rose-400 hover:text-neutral-950 transition font-medium">Записаться</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Локация и запись -->
+  <section id="contacts" class="py-24 max-w-4xl mx-auto px-4 text-center">
+    <div class="bg-neutral-900 p-10 md:p-16 rounded-3xl border border-neutral-800 shadow-2xl">
+      <h2 class="text-3xl md:text-5xl font-cormorant font-bold mb-4">Ждем вас в гостях</h2>
+      <p class="text-neutral-400 mb-8 max-w-lg mx-auto">г. Алматы, Медеуский район, Самал-2 (светлое уютное пространство, кофе и Prosecco)</p>
+      
+      <div class="inline-flex flex-col sm:flex-row items-center gap-4">
+        <a href="https://wa.me/77000000000?text=Здравствуйте!%20Хочу%20записаться" class="w-full sm:w-auto bg-rose-400 hover:bg-rose-300 text-neutral-950 px-8 py-4 rounded-full font-bold uppercase tracking-wider text-xs transition shadow-lg shadow-rose-400/20">
+          Записаться через WhatsApp
+        </a>
+        <a href="tel:+77000000000" class="w-full sm:w-auto bg-neutral-800 hover:bg-neutral-700 text-neutral-200 px-8 py-4 rounded-full font-medium text-xs transition">
+          📞 +7 (700) 000-00-00
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-neutral-800 py-8 text-center text-xs text-neutral-500">
+    © 2026 AURA Beauty Studio. Разработано Studio Web Казахстан.
+  </footer>
+</body>
+</html>
